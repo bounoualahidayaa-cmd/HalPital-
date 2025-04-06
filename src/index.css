@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@font-face {
+  font-family: "Clicker Script";
+  src: url("../public//fonts/Clicker_Script/ClickerScript-Regular.ttf")
+    format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.fontClicker {
+  font-family: "Clicker Script", cursive;
+}
