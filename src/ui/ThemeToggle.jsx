@@ -1,11 +1,17 @@
 import React from "react";
 import styled from "styled-components";
+import { useAppContext } from "../contexts/AppApi";
 
 const Theme = () => {
+  const { themeToggle, setThemeToggle } = useAppContext();
   return (
     <StyledWrapper>
       <label className="switch">
-        <input type="checkbox" />
+        <input
+          type="checkbox"
+          checked={themeToggle}
+          onChange={() => setThemeToggle(!themeToggle)}
+        />
         <span className="slider" />
       </label>
     </StyledWrapper>

@@ -1,11 +1,19 @@
 import React from "react";
 import styled from "styled-components";
+import { useAppContext } from "../contexts/AppApi";
 
-const NavBars = ({ handler }) => {
+const NavBars = () => {
+  const { isNavOpen, setIsNavOpen } = useAppContext();
+
   return (
     <StyledWrapper>
       <div>
-        <input type="checkbox" id="checkbox" onChange={handler} />
+        <input
+          type="checkbox"
+          id="checkbox"
+          checked={isNavOpen}
+          onChange={() => setIsNavOpen(!isNavOpen)}
+        />
         <label htmlFor="checkbox" className="toggle">
           <div className="bars" id="bar1" />
           <div className="bars" id="bar2" />

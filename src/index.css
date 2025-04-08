@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @custom-variant dark (&:where(.dark, .dark *));
+
 @font-face {
   font-family: "Clicker Script";
   src: url("../public//fonts/Clicker_Script/ClickerScript-Regular.ttf")
