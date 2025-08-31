@@ -1,0 +1,538 @@
+{
+  "header": {
+    "logo": "وال بيتال",
+    "logo_subtitle": "حلول الرعاية الصحية",
+    "languages": {
+      "english": "الإنجليزية",
+      "french": "الفرنسية",
+      "arabic": "العربية"
+    }
+  },
+  "nav": {
+    "appointments": "المواعيد",
+    "doctors": "الأطباء",
+    "profile": "ملفي الشخصي",
+    "login": "تسجيل الدخول",
+    "signup": "التسجيل"
+  },
+  "footer": {
+    "logo": "وال بيتال",
+    "description": "تقديم خدمات الرعاية الصحية المتميزة مع جدولة عبر الإنترنت مريحة وخطط رعاية مخصصة.",
+    "quick_links": {
+      "title": "روابط سريعة",
+      "about": "معلومات عنا",
+      "services": "الخدمات",
+      "insurance": "التأمين",
+      "blog": "المدونة",
+      "contact": "اتصل بنا"
+    },
+    "contact": {
+      "title": "الاتصال والدعم",
+      "address": "123 طريق الشفاء، الحي الطبي، CA 90210",
+      "phone": "+1 (555) 123-4567",
+      "email": "care@walpital.com"
+    },
+    "copyright": "© {{year}} وال بيتال. جميع الحقوق محفوظة.",
+    "links": {
+      "privacy": "سياسة الخصوصية",
+      "terms": "شروط الخدمة",
+      "accessibility": "إمكانية الوصول"
+    }
+  },
+  "login": {
+    "welcome": "مرحبًا بعودتك!",
+    "welcome_subtitle": "سعداء برؤيتك مرة أخرى! قم بالوصول إلى حسابك عن طريق تسجيل الدخول ببياناتك.",
+    "features": {
+      "secure": "مصادقة آمنة",
+      "fast": "وصول سريع وسهل",
+      "protection": "حماية البيانات"
+    },
+    "form": {
+      "title": "تسجيل الدخول",
+      "subtitle": "مرحبًا بعودتك! من فضلك، قم بتسجيل الدخول إلى حسابك.",
+      "email_label": "عنوان البريد الإلكتروني",
+      "email_placeholder": "you@example.com",
+      "password_label": "كلمة المرور",
+      "password_placeholder": "••••••••",
+      "forgot_password": "نسيت كلمة المرور؟",
+      "loading": "جارٍ تسجيل الدخول",
+      "new_user": "جديد هنا؟",
+      "signup_link": "إنشاء حساب",
+      "errors": {
+        "email_invalid": "يجب أن يكون حقل البريد الإلكتروني عنوان بريد إلكتروني صالح.",
+        "email_required": "حقل البريد الإلكتروني مطلوب.",
+        "password_required": "حقل كلمة المرور مطلوب."
+      }
+    }
+  },
+  "password": {
+    "title": "إعادة تعيين كلمة المرور",
+    "subtitle": "أنشئ كلمة مرور جديدة لحسابك لاستعادة الوصول إلى لوحة التحكم الشخصية الخاصة بك.",
+    "features": {
+      "strong": "حماية قوية لكلمة المرور",
+      "recovery": "استعادة سريعة للحساب",
+      "secure": "مصادقة آمنة"
+    },
+    "form": {
+      "title": "إعادة تعيين كلمة المرور",
+      "subtitle": "أدخل كلمة المرور الجديدة أدناه لإعادة تعيين حسابك.",
+      "password_label": "كلمة المرور الجديدة",
+      "confirm_label": "تأكيد كلمة المرور",
+      "placeholder": "••••••••",
+      "requirements": {
+        "title": "متطلبات كلمة المرور",
+        "length": "يجب أن تكون 5 أحرف على الأقل",
+        "number": "يجب أن تتضمن رقمًا واحدًا على الأقل"
+      },
+      "loading": "جارٍ الإعادة",
+      "submit": "إعادة تعيين كلمة المرور",
+      "errors": {
+        "number": "يجب أن يحتوي حقل كلمة المرور على رقم واحد على الأقل.",
+        "length": "يجب أن يتكون حقل كلمة المرور من 5 أحرف على الأقل.",
+        "mismatch": "تأكيد حقل كلمة المرور لا يتطابق.",
+        "required": "حقل كلمة المرور مطلوب."
+      }
+    },
+    "notifications": {
+      "title": "رسالة المصادقة",
+      "email_error": "رمز البريد الإلكتروني غير صالح أو منتهي الصلاحية.",
+      "success": "تم إعادة تعيين كلمة المرور بنجاح."
+    }
+  },
+  "email": {
+    "title": "نسيت كلمة المرور؟",
+    "subtitle": "لا داعي للقلق! يحدث ذلك. أدخل بريدك الإلكتروني وسنرسل لك رابط إعادة تعيين للعودة إلى حسابك.",
+    "steps": {
+      "enter": "أدخل عنوان بريدك الإلكتروني",
+      "receive": "استلم تعليمات إعادة التعيين",
+      "create": "أنشئ كلمة مرور جديدة"
+    },
+    "form": {
+      "title": "استعادة كلمة المرور",
+      "subtitle": "أدخل بريدك الإلكتروني لتلقي رابط إعادة تعيين كلمة المرور.",
+      "email_label": "عنوان البريد الإلكتروني",
+      "email_placeholder": "you@example.com",
+      "loading": "جارٍ الإرسال",
+      "submit": "إرسال رابط إعادة التعيين",
+      "remember": "هل تتذكر كلمة المرور؟",
+      "login_link": "العودة إلى تسجيل الدخول",
+      "errors": {
+        "invalid": "يجب أن يكون حقل البريد الإلكتروني عنوان بريد إلكتروني صالح.",
+        "required": "حقل البريد الإلكتروني مطلوب."
+      }
+    }
+  },
+  "home": {
+    "hero": {
+      "brand": "والپيتال",
+      "title": "مركز صحي",
+      "subtitle": "تجربة الرعاية الصحية المعاد تصورها مع وصول شخصي ومريح إلى المحترفين الطبيين.",
+      "features": {
+        "appointments": "حجز المواعيد مع أطباء موثوقين",
+        "consultations": "استشارات عبر الإنترنت مريحة",
+        "no_waiting": "لا أوقات انتظار",
+        "care_plans": "خطط رعاية شخصية"
+      },
+      "buttons": {
+        "book": "حجز موعد",
+        "services": "خدماتنا"
+      },
+      "image_alt": "محترفو الرعاية الصحية",
+      "trusted": {
+        "title": "الرعاية الصحية الموثوقة",
+        "subtitle": "محترفو الرعاية الطبية المؤهلون لدينا مستعدون لتقديم الرعاية التي تستحقها.",
+        "rating": "4.9 (أكثر من 2540 تقييمًا)"
+      }
+    },
+    "services": {
+      "title": "خدماتنا",
+      "title_highlight": "المميزة",
+      "title_end": "",
+      "subtitle": "استمتع بخدمات الرعاية الصحية عالية الجودة المصممة خصيصًا لتلبية احتياجاتك الخاصة",
+      "cards": {
+        "booking": {
+          "title": "حجز سهل",
+          "description": "جدولة المواعيد عبر الإنترنت في أي وقت وفي أي مكان. لا حاجة لمكالمات هاتفية أو أوراق.",
+          "link": "تعرف على المزيد"
+        },
+        "doctors": {
+          "title": "أطباء خبراء",
+          "description": "تواصل مع متخصصين معتمدين يمتلكون سنوات من الخبرة في مجالاتهم.",
+          "link": "تعرف على أطبائنا"
+        },
+        "quality": {
+          "title": "جودة مميزة",
+          "description": "خدمات الرعاية الصحية من الدرجة الأولى مع مرافق ومعدات على أحدث طراز.",
+          "link": "معاييرنا"
+        },
+        "response": {
+          "title": "استجابة سريعة",
+          "description": "احصل على إجابات سريعة لأسئلتك الصحية ومتابعات فورية للعناية بشكل أفضل.",
+          "link": "أوقات الاستجابة"
+        }
+      },
+      "stats": {
+        "satisfaction": {
+          "value": "98%",
+          "label": "رضا المرضى"
+        },
+        "doctors": {
+          "value": "أكثر من 50",
+          "label": "أطباء متخصصون"
+        },
+        "support": {
+          "value": "24/7",
+          "label": "الدعم المتاح"
+        },
+        "patients": {
+          "value": "أكثر من 15 مليون",
+          "label": "المرضى المخدومين"
+        }
+      }
+    },
+    "testimonials": {
+      "title": "ما يقوله",
+      "title_highlight": "مرضانا",
+      "title_end": "",
+      "subtitle": "اقرأ شهادات من أشخاص تغيرت حياتهم بفضل رعايتنا",
+      "cards": {
+        "one": {
+          "text": "نظام الحجز عبر الإنترنت وفر لي الكثير من الوقت. تمكنت من رؤية متخصص في نفس اليوم الذي حددت فيه موعدي. الرعاية التي تلقيتها كانت استثنائية.",
+          "initials": "ج د",
+          "name": "جون دو",
+          "since": "مريض منذ عام 2023"
+        },
+        "two": {
+          "text": "كشخص يعاني من مشاكل صحية مزمنة، كان العثور على مقدم رعاية صحية متجاوب ومهتم بمثابة تغيير جذري في حياتي. الأطباء هنا يستمعون حقًا ويضعون خطط رعاية شاملة.",
+          "initials": "ج س",
+          "name": "جين سميث",
+          "since": "مريضة منذ عام 2022"
+        },
+        "three": {
+          "text": "الدعم على مدار الساعة كان منقذًا للحياة، حرفيًا. عندما تعرض ابني لحالة طارئة طبية في الساعة الثانية صباحًا، تلقينا مساعدة وتوجيهات فورية.",
+          "initials": "ر ج",
+          "name": "روبرت جونسون",
+          "since": "مريض منذ عام 2024"
+        }
+      }
+    },
+    "cta": {
+      "title": "هل أنت مستعد لتجربة رعاية صحية أفضل؟",
+      "subtitle": "انضم إلى آلاف المرضى الراضين الذين حولوا تجربتهم الصحية مع مركز والپيتال الصحي",
+      "buttons": {
+        "register": "ابدأ الآن",
+        "contact": "اتصل بنا"
+      }
+    }
+  },
+  "booking": {
+    "loading": {
+      "text": "جارٍ تحميل مواعيدك..."
+    },
+    "header": {
+      "title": "مواعيدي",
+      "subtitle_one": "{{count}} موعد قادم",
+      "subtitle_other": "{{count}} مواعيد قادمة"
+    },
+    "appointment": {
+      "image_alt": "د. {{firstName}} {{lastName}}",
+      "doctor_name": "د. {{firstName}} {{lastName}}",
+      "date_label": "التاريخ",
+      "time_label": "الوقت",
+      "status_confirmed": "مؤكد"
+    },
+    "no_appointments": {
+      "title": "لم يتم العثور على مواعيد",
+      "subtitle": "ليس لديك حاليًا أي مواعيد قادمة مجدولة مع أطبائنا.",
+      "button": "حجز موعد"
+    },
+    "specialties": {
+      "cardiology": "طب القلب",
+      "orthopedics": "طب العظام",
+      "pediatrics": "طب الأطفال",
+      "dermatology": "طب الجلد",
+      "neurology": "طب الأعصاب",
+      "general medicine": "الطب العام"
+    }
+  },
+  "doctors": {
+    "header": {
+      "tagline": "التميز في الرعاية الصحية",
+      "title": "أطباؤنا الموقرون",
+      "subtitle": "تعرف على فريقنا المتميز من المحترفين الطبيين الذين يجمعون بين الخبرة والرحمة لتقديم أعلى معايير رعاية المرضى."
+    },
+    "card": {
+      "image_alt": "د. {{firstName}} {{lastName}}",
+      "doctor_name": "د. {{firstName}} {{lastName}}",
+      "experience": "{{years}} سنوات من الخبرة",
+      "license_label": "الرخصة:",
+      "contact_label": "الاتصال:",
+      "phone_label": "الهاتف:",
+      "available": "متوفر الآن",
+      "unavailable": "غير متوفر",
+      "book_button": "حجز موعد",
+      "unavailable_button": "غير متوفر حاليًا"
+    },
+    "no_doctors": "لم يتم العثور على أطباء",
+    "specialties": {
+      "cardiology": "طب القلب",
+      "cardiology_description": "يتخصص في تشخيص وعلاج أمراض القلب والأوعية الدموية.",
+      "orthopedics": "طب العظام",
+      "orthopedics_description": "يركز على الجهاز العضلي الهيكلي، بما في ذلك العظام والمفاصل والعضلات.",
+      "pediatrics": "طب الأطفال",
+      "pediatrics_description": "يتخصص في صحة وعلاج الرضع والأطفال والمراهقين.",
+      "dermatology": "طب الجلد",
+      "dermatology_description": "يركز على الجلد والشعر والأظافر، ويشخص ويعالج مختلف الحالات الجلدية.",
+      "neurology": "طب الأعصاب",
+      "neurology_description": "يتعامل مع اضطرابات الجهاز العصبي، بما في ذلك الدماغ والنخاع الشوكي والأعصاب.",
+      "general medicine": "الطب العام",
+      "general medicine_description": "يقدم رعاية شاملة وعلاجًا لمجموعة واسعة من الحالات التي تؤثر على الجسم."
+    }
+  },
+  "profile": {
+    "not_found": {
+      "title": "الملف الشخصي غير موجود",
+      "description": "تعذر العثور على الملف الشخصي الذي تبحث عنه.",
+      "go_back_home": "العودة إلى الصفحة الرئيسية"
+    },
+    "available_now": "متاح الآن",
+    "image_alt": "الملف الشخصي",
+    "specialty_not_set": "التخصص غير محدد",
+    "specialty": {
+      "cardiology": "طب القلب",
+      "orthopedics": "جراحة العظام",
+      "pediatrics": "طب الأطفال",
+      "dermatology": "طب الجلدية",
+      "neurology": "طب الأعصاب",
+      "general_medicine": "الطب العام"
+    },
+    "bio_not_set": "السيرة الذاتية غير محددة.",
+    "professional_information": "المعلومات المهنية",
+    "license_number_label": "رقم الترخيص",
+    "na": "غير متاح",
+    "experience_label": "الخبرة",
+    "years": "سنوات",
+    "availability_label": "التوفر",
+    "available": "متاح",
+    "unavailable": "غير متاح",
+    "contact_information": "معلومات الاتصال",
+    "email_label": "البريد الإلكتروني",
+    "email_not_set": "البريد الإلكتروني غير محدد",
+    "phone_label": "الهاتف",
+    "phone_not_set": "الهاتف غير محدد",
+    "edit_profile": "تعديل الملف الشخصي",
+    "logout": "تسجيل الخروج",
+    "book_appointment": "حجز موعد",
+    "currently_unavailable": "غير متاح حاليًا"
+  },
+  "edit_profile": {
+    "header": {
+      "title": "تعديل الملف الشخصي"
+    },
+    "form": {
+      "profile_picture_alt": "صورة الملف الشخصي",
+      "bio_label": "السيرة الذاتية",
+      "bio_placeholder": "اكتب شيئًا عن نفسك...",
+      "professional_info": "المعلومات المهنية",
+      "license_number_label": "رقم الترخيص",
+      "license_number_placeholder": "أدخل رقم الترخيص",
+      "experience_label": "سنوات الخبرة",
+      "experience_placeholder": "سنوات الخبرة",
+      "availability_label": "متاح للمواعيد",
+      "contact_info": "معلومات التواصل",
+      "phone_label": "رقم الهاتف",
+      "phone_placeholder": "أدخل رقم هاتفك",
+      "address_label": "العنوان",
+      "address_placeholder": "عنوانك"
+    },
+    "buttons": {
+      "cancel": "إلغاء",
+      "save": "تحديث الملف الشخصي"
+    },
+    "errors": {
+      "profile_picture": "يجب أن تكون صورة الملف الشخصي ملف صورة.",
+      "bio": "لا يمكن أن يكون حقل السيرة الذاتية فارغًا.",
+      "phone_number": "صيغة رقم الهاتف غير صحيحة.",
+      "address": "صيغة العنوان غير صحيحة.",
+      "update_failed": "فشل في تحديث الملف الشخصي."
+    }
+  },
+  "bookingF": {
+    "notifications": {
+      "title": "إشعار الحجز",
+      "exists": "الطلب موجود بالفعل مع هذا الطبيب.",
+      "success": "تم إرسال الطلب بنجاح إلى الطبيب."
+    }
+  },
+  "doctor_layout": {
+    "logo_name": "وال بيتال",
+    "logo_role": "دكتور",
+    "physician_portal": "بوابة الأطباء",
+    "nav": {
+      "requests": "الطلبات",
+      "appointments": "المواعيد",
+      "dashboard": "لوحة التحكم",
+      "my_profile": "ملفي الشخصي"
+    },
+    "language": {
+      "english": "الإنجليزية",
+      "french": "الفرنسية",
+      "arabic": "العربية"
+    },
+    "footer": {
+      "description": "تمكين الأطباء بأدوات متقدمة لإدارة المرضى، جدولة المواعيد بكفاءة، وتقديم الرعاية الطبية بسلاسة.",
+      "medical_resources": {
+        "title": "الموارد الطبية",
+        "clinical_guidelines": "الإرشادات السريرية",
+        "medication_database": "قاعدة بيانات الأدوية",
+        "lab_references": "مراجع المختبر",
+        "medical_library": "المكتبة الطبية",
+        "procedure_protocols": "بروتوكولات الإجراءات"
+      },
+      "technical_support": {
+        "title": "الدعم الفني",
+        "available_247": "متاح على مدار الساعة لمشكلات النظام الطبي العاجلة",
+        "phone": "1-800-WALPITAL-MD",
+        "email": "md-support@walpital.com",
+        "help_center": "مركز المساعدة"
+      },
+      "copyright": "بوابة الأطباء وال بيتال. جميع الحقوق محفوظة.",
+      "privacy_policy": "سياسة الخصوصية",
+      "terms_of_service": "شروط الخدمة",
+      "hipaa_compliance": "الامتثال لـ HIPAA"
+    }
+  },
+  "doctor_home": {
+    "hero": {
+      "title": "بوابة الأطباء",
+      "description": "مرحبًا بك في لوحة التحكم المهنية للرعاية الصحية. إدارة المرضى، المواعيد، والسجلات الطبية بسهولة.",
+      "buttons": {
+        "view_appointments": "عرض المواعيد",
+        "patient_records": "سجلات المرضى"
+      },
+      "schedule": {
+        "title": "جدول اليوم",
+        "appointments_count": "{count, plural, one {موعد واحد} few {# مواعيد} many {# موعدًا} other {# موعد}}",
+        "patient": "المريض #{number}",
+        "checkup": "فحص عام",
+        "duration": "30 دقيقة",
+        "view_full": "عرض الجدول الكامل ←"
+      }
+    },
+    "stats": {
+      "patients_treated": "المرضى المعالجون",
+      "success_rate": "معدل النجاح",
+      "support_available": "الدعم المتاح"
+    },
+    "features": {
+      "title": "أدوات",
+      "tools": "قوية",
+      "subtitle": "للمهنيين الصحيين",
+      "appointment_management": {
+        "title": "إدارة المواعيد",
+        "description": "إدارة جدولك الزمني بكفاءة باستخدام أدوات التقويم والمواعيد سهلة الاستخدام."
+      },
+      "patient_records": {
+        "title": "سجلات المرضى",
+        "description": "الوصول الفوري إلى التواريخ الكاملة للمرضى، نتائج الاختبارات، وخطط العلاج."
+      },
+      "analytics_dashboard": {
+        "title": "لوحة التحليلات",
+        "description": "تتبع مقاييس الأداء ونتائج المرضى باستخدام تحليلات شاملة."
+      },
+      "time_saving_tools": {
+        "title": "أدوات توفير الوقت",
+        "description": "تجديد الوصفات الطبية الآلي وإدارة الإحالات لتوفير الوقت الثمين."
+      }
+    },
+    "cta": {
+      "title": "هل أنت جاهز لتحسين ممارستك؟",
+      "description": "استكشف أدواتنا المتقدمة المصممة خصيصًا للمهنيين الصحيين لتحسين رعاية المرضى وتبسيط سير عملك.",
+      "buttons": {
+        "complete_profile": "إكمال ملفك الشخصي",
+        "view_tutorial": "عرض البرنامج التعليمي"
+      }
+    }
+  },
+  "doctor_requests": {
+    "header": {
+      "title": "طلبات المواعيد",
+      "description": "راجع وأدر طلبات مواعيد المرضى بسهولة"
+    },
+    "empty": {
+      "title": "لا توجد طلبات معلقة",
+      "description": "قائمة طلبات المواعيد الخاصة بك فارغة حاليًا. ستظهر الطلبات الجديدة هنا عندما يحجز المرضى مواعيد معك."
+    },
+    "card": {
+      "profile_alt": "ملف المريض",
+      "id_label": "المعرف:",
+      "visits": "{count, plural, one {زيارة سابقة واحدة} few {# زيارات سابقة} many {# زيارة سابقة} other {# زيارة سابقة}}",
+      "buttons": {
+        "accept": "قبول الطلب",
+        "decline": "رفض"
+      }
+    },
+    "notifications": {
+      "title": "إشعار الطلب",
+      "accept_success": "تم قبول الطلب بنجاح.",
+      "accept_error": "فشل في قبول الطلب.",
+      "decline_confirm": "هل أنت متأكد من حذف هذا الطلب؟",
+      "decline_success": "تم رفض الطلب بنجاح.",
+      "decline_error": "فشل في رفض الطلب."
+    }
+  },
+  "doctor_appointments": {
+    "title": "مواعيدك",
+    "subtitle": "إدارة ومتابعة جميع المواعيد المجدولة",
+    "confirm_reject": "هذا الإجراء سيؤدي إلى حذف الطلب بشكل دائم!",
+    "stats": {
+      "total": "الإجمالي",
+      "scheduled": "مجدول",
+      "completed": "مكتمل",
+      "cancelled": "ملغى"
+    },
+    "status": {
+      "scheduled": "مجدول",
+      "completed": "مكتمل",
+      "cancelled": "ملغى"
+    },
+    "doctor_image_alt": "الملف الشخصي للطبيب",
+    "doctor_prefix": "د.",
+    "specialty_not_set": "التخصص غير محدد",
+    "specialty": {
+      "cardiology": "طب القلب",
+      "orthopedics": "جراحة العظام",
+      "pediatrics": "طب الأطفال",
+      "dermatology": "طب الجلدية",
+      "neurology": "طب الأعصاب",
+      "general_medicine": "الطب العام"
+    },
+    "years_experience": "سنوات من الخبرة",
+    "license": "الرخصة:",
+    "patient_image_alt": "الملف الشخصي للمريض",
+    "gender": {
+      "male": "ذكر",
+      "female": "أنثى"
+    },
+    "details": {
+      "title": "تفاصيل الموعد",
+      "id": "المعرف",
+      "status": "الحالة"
+    },
+    "actions": {
+      "cancel": "إلغاء"
+    },
+    "empty": {
+      "title": "لا توجد مواعيد حتى الآن",
+      "description": "ليس لديك أي مواعيد مجدولة في الوقت الحالي. ستظهر مواعيدك القادمة هنا بمجرد حجزها."
+    }
+  },
+  "admin": {
+    "appointments": {
+      "notifications": {
+        "label": "إشعارات المواعيد",
+        "exists": "يوجد موعد بالفعل في الوقت المحدد."
+      }
+    }
+  }
+}

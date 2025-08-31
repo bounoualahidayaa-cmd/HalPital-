@@ -1,0 +1,538 @@
+{
+  "header": {
+    "logo": "WalPital",
+    "logo_subtitle": "SOLUTIONS DE SOINS DE SANTÉ",
+    "languages": {
+      "english": "Anglais",
+      "french": "Français",
+      "arabic": "Arabe"
+    }
+  },
+  "nav": {
+    "appointments": "Rendez-vous",
+    "doctors": "Médecins",
+    "profile": "Mon Profil",
+    "login": "Connexion",
+    "signup": "Inscription"
+  },
+  "footer": {
+    "logo": "WalPital",
+    "description": "Fournir des services de santé exceptionnels avec une planification en ligne pratique et des plans de soins personnalisés.",
+    "quick_links": {
+      "title": "Liens Rapides",
+      "about": "À Propos",
+      "services": "Services",
+      "insurance": "Assurance",
+      "blog": "Blog",
+      "contact": "Contact"
+    },
+    "contact": {
+      "title": "Contact & Support",
+      "address": "123 Voie de Guérison, Quartier Médical, CA 90210",
+      "phone": "+1 (555) 123-4567",
+      "email": "soins@walpital.com"
+    },
+    "copyright": "© {{year}} WalPital. Tous droits réservés.",
+    "links": {
+      "privacy": "Politique de Confidentialité",
+      "terms": "Conditions d'Utilisation",
+      "accessibility": "Accessibilité"
+    }
+  },
+  "login": {
+    "welcome": "Bon retour !",
+    "welcome_subtitle": "Heureux de vous revoir ! Accédez à votre compte en vous connectant avec vos informations.",
+    "features": {
+      "secure": "Authentification sécurisée",
+      "fast": "Accès rapide et facile",
+      "protection": "Protection des données"
+    },
+    "form": {
+      "title": "Connexion",
+      "subtitle": "Bon retour ! Veuillez vous connecter à votre compte.",
+      "email_label": "Adresse e-mail",
+      "email_placeholder": "vous@exemple.com",
+      "password_label": "Mot de passe",
+      "password_placeholder": "••••••••",
+      "forgot_password": "Mot de passe oublié ?",
+      "loading": "Connexion en cours",
+      "new_user": "Nouveau ici ?",
+      "signup_link": "Créer un compte",
+      "errors": {
+        "email_invalid": "Le champ e-mail doit être une adresse e-mail valide.",
+        "email_required": "Le champ e-mail est requis.",
+        "password_required": "Le champ mot de passe est requis."
+      }
+    }
+  },
+  "password": {
+    "title": "Réinitialisation du mot de passe",
+    "subtitle": "Créez un nouveau mot de passe pour votre compte afin de retrouver l'accès à votre tableau de bord personnel.",
+    "features": {
+      "strong": "Protection renforcée par mot de passe",
+      "recovery": "Récupération rapide du compte",
+      "secure": "Authentification sécurisée"
+    },
+    "form": {
+      "title": "Réinitialiser le mot de passe",
+      "subtitle": "Entrez votre nouveau mot de passe ci-dessous pour réinitialiser votre compte.",
+      "password_label": "Nouveau mot de passe",
+      "confirm_label": "Confirmer le mot de passe",
+      "placeholder": "••••••••",
+      "requirements": {
+        "title": "Exigences du mot de passe",
+        "length": "Au moins 5 caractères",
+        "number": "Inclure au moins un chiffre"
+      },
+      "loading": "Réinitialisation",
+      "submit": "Réinitialiser le mot de passe",
+      "errors": {
+        "number": "Le champ mot de passe doit contenir au moins un chiffre.",
+        "length": "Le champ mot de passe doit comporter au moins 5 caractères.",
+        "mismatch": "La confirmation du mot de passe ne correspond pas.",
+        "required": "Le champ mot de passe est requis."
+      }
+    },
+    "notifications": {
+      "title": "Message d'authentification",
+      "email_error": "Jeton d'email invalide ou expiré.",
+      "success": "Mot de passe réinitialisé avec succès."
+    }
+  },
+  "email": {
+    "title": "Mot de passe oublié ?",
+    "subtitle": "Ne vous inquiétez pas ! Ça arrive. Entrez votre e-mail et nous vous enverrons un lien de réinitialisation pour accéder à votre compte.",
+    "steps": {
+      "enter": "Entrez votre adresse e-mail",
+      "receive": "Recevez les instructions de réinitialisation",
+      "create": "Créez un nouveau mot de passe"
+    },
+    "form": {
+      "title": "Récupération du mot de passe",
+      "subtitle": "Entrez votre e-mail pour recevoir un lien de réinitialisation du mot de passe.",
+      "email_label": "Adresse e-mail",
+      "email_placeholder": "vous@exemple.com",
+      "loading": "Envoi en cours",
+      "submit": "Envoyer le lien de réinitialisation",
+      "remember": "Vous souvenez-vous de votre mot de passe ?",
+      "login_link": "Retour à la connexion",
+      "errors": {
+        "invalid": "Le champ e-mail doit être une adresse e-mail valide.",
+        "required": "Le champ e-mail est requis."
+      }
+    }
+  },
+  "home": {
+    "hero": {
+      "brand": "WalPital",
+      "title": "Centre de santé",
+      "subtitle": "Découvrez une expérience de soins de santé repensée avec un accès personnalisé et pratique à des professionnels de santé.",
+      "features": {
+        "appointments": "Prenez rendez-vous avec des médecins de confiance",
+        "consultations": "Consultations en ligne",
+        "no_waiting": "Aucun temps d'attente",
+        "care_plans": "Plans de soins personnalisés"
+      },
+      "buttons": {
+        "book_bouton": "Prendre un rendez-vous",
+        "services_bouton": "Nos services"
+      },
+      "image_alt": "Professionnels de la santé",
+      "trusted": {
+        "header": "Soins de santé fiables",
+        "title": "Nos professionnels de santé qualifiés sont prêts à fournir les soins que vous méritez.",
+        "rating": "4,9 (2 540+ avis)"
+      }
+    },
+    "services": {
+      "title": "Nos",
+      "title_highlight": "premium",
+      "services": "Services",
+      "subtitle": "Découvrez des services de santé adaptés à vos besoins spécifiques",
+      "cards": {
+        "booking": {
+          "title": "Réservation facile",
+          "description": "Planifiez des rendez-vous en ligne à tout moment, n'importe où. Pas d'appels téléphoniques ou de paperasse nécessaire.",
+          "link": "En savoir plus"
+        },
+        "doctors": {
+          "title": "Médecins experts",
+          "description": "Connectez-vous avec des spécialistes certifiés ayant des années d'expérience dans leurs domaines.",
+          "link": "Rencontrez nos médecins"
+        },
+        "quality": {
+          "title": "Qualité premium",
+          "description": "Services de santé de haut niveau avec des installations et équipements à la pointe de la technologie.",
+          "link": "Nos normes"
+        },
+        "response": {
+          "title": "Réponse rapide",
+          "description": "Obtenez des réponses rapides à vos questions de santé pour de meilleurs soins.",
+          "link": "Temps de réponse"
+        }
+      },
+      "stats": {
+        "satisfaction": {
+          "value": "98 %",
+          "label": "Satisfaction des patients"
+        },
+        "doctors": {
+          "value": "Plus de 50",
+          "label": "Médecins spécialisés"
+        },
+        "support": {
+          "value": "24h/24, 7j/7",
+          "label": "Assistance disponible"
+        },
+        "patients": {
+          "value": "Plus de 15 millions",
+          "label": "Patients servis"
+        }
+      }
+    },
+    "testimonials": {
+      "title": "Ce que nos",
+      "title_highlight_title": "patients",
+      "title_end": "disent",
+      "subtitle": "Lisez les témoignages de personnes dont la vie a été transformée par nos soins",
+      "cards": {
+        "one": {
+          "text": "Le système de réservation en ligne m'a fait gagner beaucoup de temps. J'ai pu voir un spécialiste le jour même de mon rendez-vous. Les soins reçus étaient exceptionnels.",
+          "initials": "JC",
+          "name": "Jean Dupont",
+          "since": "Patient depuis 2013"
+        },
+        "two": {
+          "text": "En tant que personne ayant des problèmes de santé chroniques, trouver un prestataire de soins attentif et réactif a changé ma vie. Les médecins ici écoutent vraiment et élaborent des plans de soins complets.",
+          "initials": "JS",
+          "name": "Jeanne Smith",
+          "since": "Patient depuis 2012"
+        },
+        "three": {
+          "text": "Le support 24h/24 et 7j/7 a été une bouée de sauvetage, littéralement. Lorsque mon fils a eu une urgence médicale à 2h du matin, nous avons reçu une assistance et des conseils immédiats.",
+          "initials": "RJ",
+          "name": "Robert Johnson",
+          "since": "Patient depuis 2014"
+        }
+      }
+    },
+    "cta": {
+      "title": "Prêt à découvrir une meilleure santé?",
+      "subtitle": "Rejoignez des milliers de patients satisfaits qui ont transformé leur expérience de santé avec le centre de santé de WalPital",
+      "buttons": {
+        "register": "Commencer maintenant",
+        "contact": "Contactez-nous"
+      }
+    }
+  },
+  "booking": {
+    "loading": {
+      "text": "Chargement de vos rendez-vous..."
+    },
+    "header": {
+      "title": "Mes rendez-vous",
+      "subtitle_one": "{{count}} rendez-vous à venir",
+      "subtitle_other": "{{count}} rendez-vous à venir"
+    },
+    "appointment": {
+      "image_alt": "Dr. {{firstName}} {{lastName}}",
+      "doctor_name": "Dr. {{firstName}} {{lastName}}",
+      "date_label": "Date",
+      "time_label": "Heure",
+      "status_confirmed": "Confirmé"
+    },
+    "no_appointments": {
+      "title": "Aucun rendez-vous trouvé",
+      "subtitle": "Vous n'avez actuellement aucun rendez-vous à venir programmé avec nos médecins.",
+      "button": "Prendre un rendez-vous"
+    },
+    "specialties": {
+      "cardiology": "Cardiologie",
+      "orthopedics": "Orthopédie",
+      "pediatrics": "Pédiatrie",
+      "dermatology": "Dermatologie",
+      "neurology": "Neurologie",
+      "general medicine": "Médecine générale"
+    }
+  },
+  "doctors": {
+    "header": {
+      "tagline": "Excellence en soins de santé",
+      "title": "Nos médecins distingués",
+      "subtitle": "Découvrez notre équipe exceptionnelle de professionnels médicaux qui allient expertise et compassion pour offrir les meilleurs standards de soins aux patients."
+    },
+    "card": {
+      "image_alt": "Dr. {{firstName}} {{lastName}}",
+      "doctor_name": "Dr. {{firstName}} {{lastName}}",
+      "experience": "{{years}} ans d'expérience",
+      "license_label": "Licence :",
+      "contact_label": "Contact :",
+      "phone_label": "Téléphone :",
+      "available": "Disponible maintenant",
+      "unavailable": "Indisponible",
+      "book_button": "Prendre un rendez-vous",
+      "unavailable_button": "Actuellement indisponible"
+    },
+    "no_doctors": "Aucun médecin trouvé",
+    "specialties": {
+      "cardiology": "Cardiologie",
+      "cardiology_description": "Spécialisée dans le diagnostic et le traitement des maladies cardiaques et cardiovasculaires.",
+      "orthopedics": "Orthopédie",
+      "orthopedics_description": "Se concentre sur le système musculo-squelettique, y compris les os, les articulations et les muscles.",
+      "pediatrics": "Pédiatrie",
+      "pediatrics_description": "Spécialisée dans la santé et le traitement des nourrissons, enfants et adolescents.",
+      "dermatology": "Dermatologie",
+      "dermatology_description": "Se concentre sur la peau, les cheveux et les ongles, diagnostiquant et traitant diverses affections cutanées.",
+      "neurology": "Neurologie",
+      "neurology_description": "Traite les troubles du système nerveux, y compris le cerveau, la moelle épinière et les nerfs.",
+      "general medicine": "Médecine générale",
+      "general medicine_description": "Offre des soins complets et un traitement pour une large gamme de conditions affectant le corps."
+    }
+  },
+  "profile": {
+    "not_found": {
+      "title": "Profil non trouvé",
+      "description": "Le profil que vous recherchez n'a pas pu être trouvé.",
+      "go_back_home": "Retourner à l'accueil"
+    },
+    "available_now": "Disponible maintenant",
+    "image_alt": "Profil",
+    "specialty_not_set": "Spécialité non définie",
+    "specialty": {
+      "cardiology": "Cardiologie",
+      "orthopedics": "Orthopédie",
+      "pediatrics": "Pédiatrie",
+      "dermatology": "Dermatologie",
+      "neurology": "Neurologie",
+      "general_medicine": "Médecine générale"
+    },
+    "bio_not_set": "Biographie non définie.",
+    "professional_information": "Informations professionnelles",
+    "license_number_label": "Numéro de licence",
+    "na": "N/D",
+    "experience_label": "Expérience",
+    "years": "ans",
+    "availability_label": "Disponibilité",
+    "available": "Disponible",
+    "unavailable": "Indisponible",
+    "contact_information": "Coordonnées",
+    "email_label": "E-mail",
+    "email_not_set": "E-mail non défini",
+    "phone_label": "Téléphone",
+    "phone_not_set": "Téléphone non défini",
+    "edit_profile": "Modifier le profil",
+    "logout": "Se déconnecter",
+    "book_appointment": "Prendre rendez-vous",
+    "currently_unavailable": "Actuellement indisponible"
+  },
+  "edit_profile": {
+    "header": {
+      "title": "Modifier le profil"
+    },
+    "form": {
+      "profile_picture_alt": "Photo de profil",
+      "bio_label": "Biographie",
+      "bio_placeholder": "Écrivez quelque chose sur vous...",
+      "professional_info": "Informations professionnelles",
+      "license_number_label": "Numéro de licence",
+      "license_number_placeholder": "Entrez le numéro de licence",
+      "experience_label": "Années d'expérience",
+      "experience_placeholder": "Années d'expérience",
+      "availability_label": "Disponible pour des rendez-vous",
+      "contact_info": "Informations de contact",
+      "phone_label": "Numéro de téléphone",
+      "phone_placeholder": "Entrez votre numéro",
+      "address_label": "Adresse",
+      "address_placeholder": "Votre adresse"
+    },
+    "buttons": {
+      "cancel": "Annuler",
+      "save": "Mettre à jour le profil"
+    },
+    "errors": {
+      "profile_picture": "La photo de profil doit être un fichier image.",
+      "bio": "Le champ de biographie ne peut pas être vide.",
+      "phone_number": "Le format du numéro de téléphone est invalide.",
+      "address": "Le format de l'adresse est incorrect.",
+      "update_failed": "Échec de la mise à jour du profil."
+    }
+  },
+  "bookingF": {
+    "notifications": {
+      "title": "Notification de réservation",
+      "exists": "Une demande existe déjà avec ce médecin.",
+      "success": "La demande a été envoyée avec succès au médecin."
+    }
+  },
+  "doctor_layout": {
+    "logo_name": "WalPital",
+    "logo_role": "MD",
+    "physician_portal": "PORTAIL DES MÉDECINS",
+    "nav": {
+      "requests": "Demandes",
+      "appointments": "Rendez-vous",
+      "dashboard": "Tableau de bord",
+      "my_profile": "Mon profil"
+    },
+    "language": {
+      "english": "Anglais",
+      "french": "Français",
+      "arabic": "Arabe"
+    },
+    "footer": {
+      "description": "Permettre aux médecins d'utiliser des outils avancés pour la gestion des patients, la planification efficace des rendez-vous et la prestation de soins médicaux fluides.",
+      "medical_resources": {
+        "title": "Ressources médicales",
+        "clinical_guidelines": "Directives cliniques",
+        "medication_database": "Base de données des médicaments",
+        "lab_references": "Références de laboratoire",
+        "medical_library": "Bibliothèque médicale",
+        "procedure_protocols": "Protocoles de procédures"
+      },
+      "technical_support": {
+        "title": "Support technique",
+        "available_247": "Disponible 24/7 pour les problèmes urgents du système médical",
+        "phone": "1-800-WALPITAL-MD",
+        "email": "md-support@walpital.com",
+        "help_center": "Centre d'aide"
+      },
+      "copyright": "Portail des médecins WalPital. Tous droits réservés.",
+      "privacy_policy": "Politique de confidentialité",
+      "terms_of_service": "Conditions de service",
+      "hipaa_compliance": "Conformité HIPAA"
+    }
+  },
+  "doctor_home": {
+    "hero": {
+      "title": "Portail des médecins",
+      "description": "Bienvenue sur votre tableau de bord professionnel de santé. Gérez les patients, les rendez-vous et les dossiers médicaux avec facilité.",
+      "buttons": {
+        "view_appointments": "Voir les rendez-vous",
+        "patient_records": "Dossiers des patients"
+      },
+      "schedule": {
+        "title": "Programme d'aujourd'hui",
+        "appointments_count": "{count, plural, one {# rendez-vous} other {# rendez-vous}}",
+        "patient": "Patient #{number}",
+        "checkup": "Bilan général",
+        "duration": "30 min",
+        "view_full": "Voir le programme complet →"
+      }
+    },
+    "stats": {
+      "patients_treated": "Patients traités",
+      "success_rate": "Taux de réussite",
+      "support_available": "Support disponible"
+    },
+    "features": {
+      "title": "Outils",
+      "tools": "puissants",
+      "subtitle": "pour les professionnels de santé",
+      "appointment_management": {
+        "title": "Gestion des rendez-vous",
+        "description": "Gérez efficacement votre emploi du temps avec des outils de calendrier et de rendez-vous faciles à utiliser."
+      },
+      "patient_records": {
+        "title": "Dossiers des patients",
+        "description": "Accédez instantanément aux historiques complets des patients, aux résultats de tests et aux plans de traitement."
+      },
+      "analytics_dashboard": {
+        "title": "Tableau de bord analytique",
+        "description": "Suivez les métriques de performance et les résultats des patients avec des analyses complètes."
+      },
+      "time_saving_tools": {
+        "title": "Outils gain de temps",
+        "description": "Renouvellements automatisés des ordonnances et gestion des références pour gagner du temps précieux."
+      }
+    },
+    "cta": {
+      "title": "Prêt à optimiser votre pratique ?",
+      "description": "Découvrez nos outils avancés conçus spécifiquement pour les professionnels de santé afin d'améliorer les soins aux patients et de rationaliser votre flux de travail.",
+      "buttons": {
+        "complete_profile": "Compléter votre profil",
+        "view_tutorial": "Voir le tutoriel"
+      }
+    }
+  },
+  "doctor_requests": {
+    "header": {
+      "title": "Demandes de rendez-vous",
+      "description": "Examinez et gérez facilement les demandes de rendez-vous de vos patients"
+    },
+    "empty": {
+      "title": "Aucune demande en attente",
+      "description": "Votre file d'attente de demandes de rendez-vous est actuellement vide. Les nouvelles demandes apparaîtront ici lorsque les patients prendront rendez-vous avec vous."
+    },
+    "card": {
+      "profile_alt": "Profil du patient",
+      "id_label": "ID :",
+      "visits": "{count, plural, one {# visite précédente} other {# visites précédentes}}",
+      "buttons": {
+        "accept": "Accepter la demande",
+        "decline": "Refuser"
+      }
+    },
+    "notifications": {
+      "title": "Notification de demande",
+      "accept_success": "Demande acceptée avec succès.",
+      "accept_error": "Échec de l'acceptation de la demande.",
+      "decline_confirm": "Êtes-vous sûr de vouloir supprimer cette demande ?",
+      "decline_success": "Demande refusée avec succès.",
+      "decline_error": "Échec du refus de la demande."
+    }
+  },
+  "doctor_appointments": {
+    "title": "Vos rendez-vous",
+    "subtitle": "Gérez et suivez tous vos rendez-vous programmés",
+    "confirm_reject": "Cette action supprimera la demande de manière permanente !",
+    "stats": {
+      "total": "Total",
+      "scheduled": "Programmé",
+      "completed": "Terminé",
+      "cancelled": "Annulé"
+    },
+    "status": {
+      "scheduled": "Programmé",
+      "completed": "Terminé",
+      "cancelled": "Annulé"
+    },
+    "doctor_image_alt": "Profil du médecin",
+    "doctor_prefix": "Dr.",
+    "specialty_not_set": "Spécialité non définie",
+    "specialty": {
+      "cardiology": "Cardiologie",
+      "orthopedics": "Orthopédie",
+      "pediatrics": "Pédiatrie",
+      "dermatology": "Dermatologie",
+      "neurology": "Neurologie",
+      "general_medicine": "Médecine générale"
+    },
+    "years_experience": "ans d'expérience",
+    "license": "Licence :",
+    "patient_image_alt": "Profil du patient",
+    "gender": {
+      "male": "Homme",
+      "female": "Femme"
+    },
+    "details": {
+      "title": "Détails du rendez-vous",
+      "id": "ID",
+      "status": "Statut"
+    },
+    "actions": {
+      "cancel": "Annuler"
+    },
+    "empty": {
+      "title": "Aucun rendez-vous pour l'instant",
+      "description": "Vous n'avez aucun rendez-vous programmé pour le moment. Vos rendez-vous à venir apparaîtront ici une fois réservés."
+    }
+  },
+  "admin": {
+    "appointments": {
+      "notifications": {
+        "label": "Notifications de rendez-vous",
+        "exists": "Un rendez-vous existe déjà à l'heure sélectionnée."
+      }
+    }
+  }
+}

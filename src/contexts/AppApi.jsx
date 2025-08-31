@@ -8,7 +8,7 @@ function AppApi({ children }) {
   });
   const [isNavOpen, setIsNavOpen] = useState(false);
   const location = useLocation();
-  useEffect(() => {
+  useEffect(() => { 
     if (themeToggle) {
       document.documentElement.classList.add("dark");
     } else {
@@ -16,6 +16,7 @@ function AppApi({ children }) {
     }
     localStorage.setItem("themeToggle", JSON.stringify(themeToggle));
   }, [themeToggle]);
+
   useEffect(() => {
     setIsNavOpen(false);
   }, [location]);
@@ -35,5 +36,6 @@ function AppApi({ children }) {
     </AppContext.Provider>
   );
 }
+
 export const useAppContext = () => useContext(AppContext);
 export default AppApi;

@@ -3,7 +3,7 @@ import styled from "styled-components";
 import { useAppContext } from "../contexts/AppApi";
 
 const NavBars = () => {
-  const { isNavOpen, setIsNavOpen } = useAppContext();
+  const { isNavOpen, setIsNavOpen, themeToggle } = useAppContext();
 
   return (
     <StyledWrapper>
@@ -12,12 +12,24 @@ const NavBars = () => {
           type="checkbox"
           id="checkbox"
           checked={isNavOpen}
-          onChange={() => setIsNavOpen(!isNavOpen)}
+          onChange={() => {
+            setIsNavOpen(!isNavOpen);
+            console.log(isNavOpen);
+          }}
         />
         <label htmlFor="checkbox" className="toggle">
-          <div className="bars" id="bar1" />
-          <div className="bars" id="bar2" />
-          <div className="bars" id="bar3" />
+          <div
+            className={`bars ${themeToggle ? "bg-white" : "bg-black"}`}
+            id="bar1"
+          />
+          <div
+            className={`bars ${themeToggle ? "bg-white" : "bg-black"}`}
+            id="bar2"
+          />
+          <div
+            className={`bars ${themeToggle ? "bg-white" : "bg-black"}`}
+            id="bar3"
+          />
         </label>
       </div>
     </StyledWrapper>
@@ -45,7 +57,6 @@ const StyledWrapper = styled.div`
   .bars {
     width: 100%;
     height: 4px;
-    background-color: white;
     border-radius: 4px;
   }
 

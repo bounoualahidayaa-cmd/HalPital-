@@ -1,0 +1,538 @@
+{
+  "header": {
+    "logo": "WalPital",
+    "logo_subtitle": "HEALTHCARE SOLUTIONS",
+    "languages": {
+      "english": "English",
+      "french": "French",
+      "arabic": "Arabic"
+    }
+  },
+  "nav": {
+    "appointments": "Appointments",
+    "doctors": "Doctors",
+    "profile": "My Profile",
+    "login": "Login",
+    "signup": "Sign Up"
+  },
+  "footer": {
+    "logo": "WalPital",
+    "description": "Providing exceptional healthcare services with convenient online scheduling and personalized care plans.",
+    "quick_links": {
+      "title": "Quick Links",
+      "about": "About Us",
+      "services": "Services",
+      "insurance": "Insurance",
+      "blog": "Blog",
+      "contact": "Contact"
+    },
+    "contact": {
+      "title": "Contact & Support",
+      "address": "123 Healing Way, Medical District, CA 90210",
+      "phone": "+1 (555) 123-4567",
+      "email": "care@walpital.com"
+    },
+    "copyright": "© {{year}} WalPital. All rights reserved.",
+    "links": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "accessibility": "Accessibility"
+    }
+  },
+  "login": {
+    "welcome": "Welcome Back!",
+    "welcome_subtitle": "Glad to see you again! Access your account by logging in with your details.",
+    "features": {
+      "secure": "Secure Authentication",
+      "fast": "Fast & Easy Access",
+      "protection": "Data Protection"
+    },
+    "form": {
+      "title": "Login",
+      "subtitle": "Welcome back! Please login to your account.",
+      "email_label": "Email Address",
+      "email_placeholder": "you@example.com",
+      "password_label": "Password",
+      "password_placeholder": "••••••••",
+      "forgot_password": "Forgot Password?",
+      "loading": "Logging in",
+      "new_user": "New here?",
+      "signup_link": "Create an account",
+      "errors": {
+        "email_invalid": "The email field must be a valid email address.",
+        "email_required": "Email field is required.",
+        "password_required": "Password field is required."
+      }
+    }
+  },
+  "password": {
+    "title": "Password Reset",
+    "subtitle": "Create a new password for your account to regain access to your personal dashboard.",
+    "features": {
+      "strong": "Strong Password Protection",
+      "recovery": "Quick Account Recovery",
+      "secure": "Secure Authentication"
+    },
+    "form": {
+      "title": "Reset Password",
+      "subtitle": "Enter your new password below to reset your account.",
+      "password_label": "New Password",
+      "confirm_label": "Confirm Password",
+      "placeholder": "••••••••",
+      "requirements": {
+        "title": "Password Requirements",
+        "length": "At least 5 characters long",
+        "number": "Include at least one number"
+      },
+      "loading": "Resetting",
+      "submit": "Reset Password",
+      "errors": {
+        "number": "The password field must contain at least one number.",
+        "length": "The password field must be at least 5 characters",
+        "mismatch": "The password field confirmation does not match.",
+        "required": "The password field is required."
+      }
+    },
+    "notifications": {
+      "title": "Authentication Message",
+      "email_error": "Invalid or expired email token.",
+      "success": "Password reset successfully."
+    }
+  },
+  "email": {
+    "title": "Forgot Password?",
+    "subtitle": "Don't worry! It happens. Enter your email and we'll send you a reset link to get back into your account.",
+    "steps": {
+      "enter": "Enter your email address",
+      "receive": "Receive reset instructions",
+      "create": "Create new password"
+    },
+    "form": {
+      "title": "Password Recovery",
+      "subtitle": "Enter your email to receive a password reset link.",
+      "email_label": "Email Address",
+      "email_placeholder": "you@example.com",
+      "loading": "Sending",
+      "submit": "Send Reset Link",
+      "remember": "Remember your password?",
+      "login_link": "Back to Login",
+      "errors": {
+        "invalid": "The email field must be a valid email address.",
+        "required": "The email field is required."
+      }
+    }
+  },
+  "home": {
+    "hero": {
+      "brand": "alPital",
+      "title": "Health Center",
+      "subtitle": "Experience healthcare reimagined with personalized, convenient access to medical professionals.",
+      "features": {
+        "appointments": "Book appointments with trusted doctors",
+        "consultations": "Convenient online consultations",
+        "no_waiting": "No waiting times",
+        "care_plans": "Personalized care plans"
+      },
+      "buttons": {
+        "book": "Book an Appointment",
+        "services": "Our Services"
+      },
+      "image_alt": "Healthcare professionals",
+      "trusted": {
+        "title": "Trusted Healthcare",
+        "subtitle": "Our qualified medical professionals are ready to provide the care you deserve.",
+        "rating": "4.9 (2,540+ reviews)"
+      }
+    },
+    "services": {
+      "title": "Our",
+      "title_highlight": "Premium",
+      "title_end": "Services",
+      "subtitle": "Experience the highest quality healthcare services tailored to your specific needs",
+      "cards": {
+        "booking": {
+          "title": "Easy Booking",
+          "description": "Schedule appointments online anytime, anywhere. No phone calls or paperwork needed.",
+          "link": "Learn More"
+        },
+        "doctors": {
+          "title": "Expert Doctors",
+          "description": "Connect with board-certified specialists with years of experience in their fields.",
+          "link": "Meet Our Doctors"
+        },
+        "quality": {
+          "title": "Premium Quality",
+          "description": "Top-tier healthcare services with state-of-the-art facilities and equipment.",
+          "link": "Our Standards"
+        },
+        "response": {
+          "title": "Rapid Response",
+          "description": "Get quick answers to your health questions and prompt follow-ups for better care.",
+          "link": "Response Times"
+        }
+      },
+      "stats": {
+        "satisfaction": {
+          "value": "98%",
+          "label": "Patient Satisfaction"
+        },
+        "doctors": {
+          "value": "50+",
+          "label": "Specialized Doctors"
+        },
+        "support": {
+          "value": "24/7",
+          "label": "Support Available"
+        },
+        "patients": {
+          "value": "15m+",
+          "label": "Patients Served"
+        }
+      }
+    },
+    "testimonials": {
+      "title": "What Our",
+      "title_highlight": "Patients",
+      "title_end": "Say",
+      "subtitle": "Read testimonials from people whose lives were changed by our care",
+      "cards": {
+        "one": {
+          "text": "The online booking system saved me so much time. I was able to see a specialist the same day I made my appointment. The care I received was exceptional.",
+          "initials": "JD",
+          "name": "John Doe",
+          "since": "Patient since 2023"
+        },
+        "two": {
+          "text": "As someone with chronic health issues, finding a responsive and caring healthcare provider has been life-changing. The doctors here truly listen and develop comprehensive care plans.",
+          "initials": "JS",
+          "name": "Jane Smith",
+          "since": "Patient since 2022"
+        },
+        "three": {
+          "text": "The 24/7 support has been a lifesaver, literally. When my son had a medical emergency at 2 AM, we got immediate assistance and guidance. I can't thank the team enough.",
+          "initials": "RJ",
+          "name": "Robert Johnson",
+          "since": "Patient since 2024"
+        }
+      }
+    },
+    "cta": {
+      "title": "Ready to Experience Better Healthcare?",
+      "subtitle": "Join thousands of satisfied patients who have transformed their healthcare experience with WalPital Health Center",
+      "buttons": {
+        "register": "Get Started Now",
+        "contact": "Contact Us"
+      }
+    }
+  },
+  "booking": {
+    "loading": {
+      "text": "Loading your appointments..."
+    },
+    "header": {
+      "title": "My Appointments",
+      "subtitle_one": "{{count}} upcoming appointment",
+      "subtitle_other": "{{count}} upcoming appointments"
+    },
+    "appointment": {
+      "image_alt": "Dr. {{firstName}} {{lastName}}",
+      "doctor_name": "Dr. {{firstName}} {{lastName}}",
+      "date_label": "Date",
+      "time_label": "Time",
+      "status_confirmed": "Confirmed"
+    },
+    "no_appointments": {
+      "title": "No Appointments Found",
+      "subtitle": "You currently don't have any upcoming appointments scheduled with our doctors.",
+      "button": "Book Appointment"
+    },
+    "specialties": {
+      "cardiology": "Cardiology",
+      "orthopedics": "Orthopedics",
+      "pediatrics": "Pediatrics",
+      "dermatology": "Dermatology",
+      "neurology": "Neurology",
+      "general medicine": "General Medicine"
+    }
+  },
+  "doctors": {
+    "header": {
+      "tagline": "Healthcare Excellence",
+      "title": "Our Distinguished Physicians",
+      "subtitle": "Meet our exceptional team of medical professionals who combine expertise with compassion to deliver the highest standard of patient care."
+    },
+    "card": {
+      "image_alt": "Dr. {{firstName}} {{lastName}}",
+      "doctor_name": "Dr. {{firstName}} {{lastName}}",
+      "experience": "{{years}} years experience",
+      "license_label": "License:",
+      "contact_label": "Contact:",
+      "phone_label": "Phone:",
+      "available": "Available Now",
+      "unavailable": "Unavailable",
+      "book_button": "Book Appointment",
+      "unavailable_button": "Currently Unavailable"
+    },
+    "no_doctors": "No doctors found",
+    "specialties": {
+      "cardiology": "Cardiology",
+      "cardiology_description": "Specializes in diagnosing and treating heart and cardiovascular diseases.",
+      "orthopedics": "Orthopedics",
+      "orthopedics_description": "Focuses on the musculoskeletal system, including bones, joints, and muscles.",
+      "pediatrics": "Pediatrics",
+      "pediatrics_description": "Specializes in the health and treatment of infants, children, and adolescents.",
+      "dermatology": "Dermatology",
+      "dermatology_description": "Focuses on the skin, hair, and nails, diagnosing and treating various skin conditions.",
+      "neurology": "Neurology",
+      "neurology_description": "Deals with disorders of the nervous system, including the brain, spinal cord, and nerves.",
+      "general medicine": "General Medicine",
+      "general medicine_description": "Offers comprehensive care and treatment for a wide range of conditions affecting the body."
+    }
+  },
+  "profile": {
+    "not_found": {
+      "title": "Profile Not Found",
+      "description": "The profile you're looking for could not be found.",
+      "go_back_home": "Go Back Home"
+    },
+    "available_now": "Available Now",
+    "image_alt": "Profile",
+    "specialty_not_set": "Specialty not set",
+    "specialty": {
+      "cardiology": "Cardiology",
+      "orthopedics": "Orthopedics",
+      "pediatrics": "Pediatrics",
+      "dermatology": "Dermatology",
+      "neurology": "Neurology",
+      "general_medicine": "General Medicine"
+    },
+    "bio_not_set": "Bio not set.",
+    "professional_information": "Professional Information",
+    "license_number_label": "License Number",
+    "na": "N/A",
+    "experience_label": "Experience",
+    "years": "years",
+    "availability_label": "Availability",
+    "available": "Available",
+    "unavailable": "Unavailable",
+    "contact_information": "Contact Information",
+    "email_label": "Email",
+    "email_not_set": "Email not set",
+    "phone_label": "Phone",
+    "phone_not_set": "Phone not set",
+    "edit_profile": "Edit Profile",
+    "logout": "Logout",
+    "book_appointment": "Book Appointment",
+    "currently_unavailable": "Currently Unavailable"
+  },
+  "edit_profile": {
+    "header": {
+      "title": "Edit Profile"
+    },
+    "form": {
+      "profile_picture_alt": "Profile Picture",
+      "bio_label": "Bio",
+      "bio_placeholder": "Write something about yourself...",
+      "professional_info": "Professional Information",
+      "license_number_label": "License Number",
+      "license_number_placeholder": "Enter license number",
+      "experience_label": "Years Experience",
+      "experience_placeholder": "Years of experience",
+      "availability_label": "Available for Appointments",
+      "contact_info": "Contact Information",
+      "phone_label": "Phone Number",
+      "phone_placeholder": "Enter your mobile",
+      "address_label": "Address",
+      "address_placeholder": "Your address"
+    },
+    "buttons": {
+      "cancel": "Cancel",
+      "save": "Update Profile"
+    },
+    "errors": {
+      "profile_picture": "The profile picture must be an image file.",
+      "bio": "The bio field cannot be empty.",
+      "phone_number": "The phone number format is invalid.",
+      "address": "The address format is invalid.",
+      "update_failed": "Failed to update profile."
+    }
+  },
+  "bookingF": {
+    "notifications": {
+      "title": "Booking Notification",
+      "exists": "Request already exists with this doctor.",
+      "success": "Request successfully sent to the doctor."
+    }
+  },
+  "doctor_layout": {
+    "logo_name": "WalPital",
+    "logo_role": "MD",
+    "physician_portal": "PHYSICIAN PORTAL",
+    "nav": {
+      "requests": "Requests",
+      "appointments": "Appointments",
+      "dashboard": "Dashboard",
+      "my_profile": "My Profile"
+    },
+    "language": {
+      "english": "English",
+      "french": "French",
+      "arabic": "Arabic"
+    },
+    "footer": {
+      "description": "Empowering physicians with advanced tools for patient management, efficient appointment scheduling, and seamless medical care delivery.",
+      "medical_resources": {
+        "title": "Medical Resources",
+        "clinical_guidelines": "Clinical Guidelines",
+        "medication_database": "Medication Database",
+        "lab_references": "Lab References",
+        "medical_library": "Medical Library",
+        "procedure_protocols": "Procedure Protocols"
+      },
+      "technical_support": {
+        "title": "Technical Support",
+        "available_247": "Available 24/7 for urgent medical system issues",
+        "phone": "1-800-WALPITAL-MD",
+        "email": "md-support@walpital.com",
+        "help_center": "Help Center"
+      },
+      "copyright": "WalPital Physician Portal. All rights reserved.",
+      "privacy_policy": "Privacy Policy",
+      "terms_of_service": "Terms of Service",
+      "hipaa_compliance": "HIPAA Compliance"
+    }
+  },
+  "doctor_home": {
+    "hero": {
+      "title": "Doctor Portal",
+      "description": "Welcome to your professional healthcare dashboard. Manage patients, appointments, and medical records with ease.",
+      "buttons": {
+        "view_appointments": "View Appointments",
+        "patient_records": "Patient Records"
+      },
+      "schedule": {
+        "title": "Today's Schedule",
+        "appointments_count": "{count, plural, one {# Appointment} other {# Appointments}}",
+        "patient": "Patient #{number}",
+        "checkup": "General Checkup",
+        "duration": "30 min",
+        "view_full": "View Full Schedule →"
+      }
+    },
+    "stats": {
+      "patients_treated": "Patients Treated",
+      "success_rate": "Success Rate",
+      "support_available": "Support Available"
+    },
+    "features": {
+      "title": "Powerful",
+      "tools": "Tools",
+      "subtitle": "for Healthcare Professionals",
+      "appointment_management": {
+        "title": "Appointment Management",
+        "description": "Efficiently manage your schedule with easy-to-use calendar and appointment tools."
+      },
+      "patient_records": {
+        "title": "Patient Records",
+        "description": "Access complete patient histories, test results, and treatment plans instantly."
+      },
+      "analytics_dashboard": {
+        "title": "Analytics Dashboard",
+        "description": "Track performance metrics and patient outcomes with comprehensive analytics."
+      },
+      "time_saving_tools": {
+        "title": "Time-Saving Tools",
+        "description": "Automated prescription renewals and referral management to save valuable time."
+      }
+    },
+    "cta": {
+      "title": "Ready to Optimize Your Practice?",
+      "description": "Explore our advanced tools designed specifically for healthcare professionals to enhance patient care and streamline your workflow.",
+      "buttons": {
+        "complete_profile": "Complete Your Profile",
+        "view_tutorial": "View Tutorial"
+      }
+    }
+  },
+  "doctor_requests": {
+    "header": {
+      "title": "Appointment Requests",
+      "description": "Review and manage your patient appointment requests with ease"
+    },
+    "empty": {
+      "title": "No Pending Requests",
+      "description": "Your appointment request queue is currently empty. New requests will appear here when patients schedule appointments with you."
+    },
+    "card": {
+      "profile_alt": "Patient Profile",
+      "id_label": "ID:",
+      "visits": "{count, plural, one {# previous visit} other {# previous visits}}",
+      "buttons": {
+        "accept": "Accept Request",
+        "decline": "Decline"
+      }
+    },
+    "notifications": {
+      "title": "Request Notification",
+      "accept_success": "Request accepted successfully.",
+      "accept_error": "Failed to accept request.",
+      "decline_confirm": "Are you sure about deleting this request?",
+      "decline_success": "Request declined successfully.",
+      "decline_error": "Failed to decline request."
+    }
+  },
+  "doctor_appointments": {
+    "title": "Your Appointments",
+    "subtitle": "Manage and track all your scheduled appointments",
+    "confirm_reject": "This action will delete request permanently!",
+    "stats": {
+      "total": "Total",
+      "scheduled": "Scheduled",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "status": {
+      "scheduled": "Scheduled",
+      "completed": "Completed",
+      "cancelled": "Cancelled"
+    },
+    "doctor_image_alt": "Doctor Profile",
+    "doctor_prefix": "Dr.",
+    "specialty_not_set": "Specialty not set",
+    "specialty": {
+      "cardiology": "Cardiology",
+      "orthopedics": "Orthopedics",
+      "pediatrics": "Pediatrics",
+      "dermatology": "Dermatology",
+      "neurology": "Neurology",
+      "general_medicine": "General Medicine"
+    },
+    "years_experience": "years experience",
+    "license": "License:",
+    "patient_image_alt": "Patient Profile",
+    "gender": {
+      "male": "Male",
+      "female": "Female"
+    },
+    "details": {
+      "title": "Appointment Details",
+      "id": "ID",
+      "status": "Status"
+    },
+    "actions": {
+      "cancel": "Cancel"
+    },
+    "empty": {
+      "title": "No Appointments Yet",
+      "description": "You don't have any appointments scheduled at the moment. Your upcoming appointments will appear here once they're booked."
+    }
+  },
+  "admin": {
+    "appointments": {
+      "notifications": {
+        "label": "Appointment Notifications",
+        "exists": "An appointment already exists at the selected time."
+      }
+    }
+  }
+}

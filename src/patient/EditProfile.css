@@ -1,0 +1,71 @@
+/* Base styles for react-phone-number-input */
+.react-phone-number-input input {
+  background-color: transparent !important;
+  outline: none !important;
+  color: inherit !important;
+}
+
+/* Ensure the entire PhoneInput container is styled */
+.custom-phone-input {
+  background-color: transparent !important;
+  outline: none !important;
+}
+
+/* Focus styles for the container */
+.custom-phone-input:focus-within {
+  outline: none !important;
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0
+    var(--tw-ring-offset-width) var(--tw-ring-offset-color) !important;
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0
+    calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color) !important;
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow),
+    var(--tw-shadow, 0 0 #0000) !important;
+  --tw-ring-color: rgba(
+    20,
+    184,
+    166,
+    0.5
+  ) !important; /* teal-500 with opacity */
+  transition-property: all !important;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+  transition-duration: 200ms !important;
+}
+
+/* Style the country dropdown menu */
+.react-phone-number-input__country {
+  background-color: #f8fafc !important; /* slate-50 for light mode */
+  color: #1e293b !important; /* slate-800 */
+  border: 1px solid #e2e8f0 !important; /* slate-200 */
+  border-radius: 0.75rem !important;
+}
+
+/* Style individual country options */
+.react-phone-number-input__country--native option {
+  background-color: #f8fafc !important; /* slate-50 */
+  color: #1e293b !important; /* slate-800 */
+}
+
+/* Dark mode styles */
+@media (prefers-color-scheme: dark) {
+  .custom-phone-input:focus-within {
+    --tw-ring-color: rgba(
+      45,
+      212,
+      191,
+      0.5
+    ) !important; /* teal-400 with opacity */
+  }
+
+  /* Dark mode country dropdown */
+  .react-phone-number-input__country {
+    background-color: #1e293b !important; /* slate-800 */
+    color: #f1f5f9 !important; /* slate-100 */
+    border: 1px solid #475569 !important; /* slate-600 */
+  }
+
+  /* Dark mode country options */
+  .react-phone-number-input__country--native option {
+    background-color: #1e293b !important; /* slate-800 */
+    color: #f1f5f9 !important; /* slate-100 */
+  }
+}

@@ -1,12 +1,20 @@
-import React, { useContext, useState } from "react";
+import React, { useContext, useEffect, useState } from "react";
 import Cookies from "js-cookie";
-import { useNavigate } from "react-router-dom";
+import domain from "../backend/domain";
+import { useLocation, useNavigate } from "react-router-dom";
 import { toast } from "react-toastify";
+import { showToast } from "../ui/Toast";
+import { Loader } from "lucide-react";
+import { useAppContext } from "./AppApi";
+import { useTranslation } from "react-i18next";
 const AuthContext = React.createContext();
 function AuthApi({ children }) {
+  const { themeToggle } = useAppContext();
+  const { t } = useTranslation();
   const navigate = useNavigate();
-  const [isLogged, setIsLogged] = useState(true);
+  const [isLogged, setIsLogged] = useState(false);
   const [userInfos, setUserInfos] = useState(null);
+  const [loading, setLoading] = useState(true);
   const baseLogin = {
     email: "",
     password: "",
@@ -43,9 +51,8 @@ function AuthApi({ children }) {
 
   const [resetErrors, setResetErrors] = useState(baseReset);
   const [resetLoading, setResetLoading] = useState(null);
-
   const getCsrfToken = async () => {
-    await fetch("http://192.168.1.7:8000/sanctum/csrf-cookie", {
+    await fetch(`http://${domain}:8000/sanctum/csrf-cookie`, {
       method: "GET",
       credentials: "include",
     });
@@ -53,7 +60,7 @@ function AuthApi({ children }) {
   const user = async () => {
     try {
       await getCsrfToken();
-      const response = await fetch("http://192.168.1.7:8000/api/user", {
+      const response = await fetch(`http://${domain}:8000/api/user`, {
         method: "GET",
         credentials: "include",
         headers: {
@@ -64,20 +71,30 @@ function AuthApi({ children }) {
       if (response.status == 401) {
         setIsLogged(false);
         setUserInfos(null);
+        setLoading(false);
       } else if (response.status == 200) {
         const answer = await response.json();
         setIsLogged(true);
         setUserInfos(answer);
+        setLoading(false);
       }
     } catch (err) {
       console.error(err);
+      setLoading(false);
+    } finally {
+      setLoading(false);
     }
   };
+  const location = useLocation();
+  const from = location?.state?.from?.pathname || "/";
+  useEffect(() => {
+    user();
+  }, []);
   const login = async (credentials) => {
     setLoginLoading(true);
     try {
       await getCsrfToken();
-      const response = await fetch("http://192.168.1.7:8000/login", {
+      const response = await fetch(`http://${domain}:8000/login`, {
         method: "POST",
         credentials: "include",
         headers: {
@@ -94,11 +111,22 @@ function AuthApi({ children }) {
         setIsLogged(false);
         setUserInfos(null);
       }
-      if (response.status == 200) {
+      if (response.status === 200) {
         const answer = await response.json();
         setIsLogged(true);
-        setUserInfos(answer);
-        navigate("/");
+        setUserInfos(answer.user);
+        console.log(from);
+
+        if (answer.user.role_id === 2) {
+          navigate("/doctor");
+          return;
+        } else if (answer.user.role_id === 3) {
+          navigate("/admin");
+          return;
+        } else if (answer.user.role_id === 1) {
+          navigate(from, { replace: true });
+          return;
+        }
       }
     } catch (err) {
       console.error(err);
@@ -110,7 +138,7 @@ function AuthApi({ children }) {
     setLogoutLoading(true);
     try {
       await getCsrfToken();
-      const response = await fetch("http://192.168.1.7:8000/logout", {
+      const response = await fetch(`http://${domain}:8000/logout`, {
         method: "POST",
         credentials: "include",
         headers: {
@@ -136,7 +164,7 @@ function AuthApi({ children }) {
     setSignupLoading(true);
     try {
       await getCsrfToken();
-      const response = await fetch("http://192.168.1.7:8000/register", {
+      const response = await fetch(`http://${domain}:8000/register`, {
         method: "POST",
         credentials: "include",
         headers: {
@@ -156,7 +184,7 @@ function AuthApi({ children }) {
         const answer = await response.json();
         setIsLogged(true);
         setUserInfos(answer.user);
-        navigate("/booking");
+        navigate("/appointments");
       } else {
         setIsLogged(false);
         setUserInfos(null);
@@ -171,7 +199,8 @@ function AuthApi({ children }) {
   const email = async (credentials) => {
     setEmailLoading(true);
     try {
-      const response = await fetch("http://192.168.1.7:8000/forgot-password", {
+      getCsrfToken();
+      const response = await fetch(`http://${domain}:8000/forgot-password`, {
         method: "POSt",
         credentials: "include",
         headers: {
@@ -199,7 +228,8 @@ function AuthApi({ children }) {
   const reset = async (credentials) => {
     setResetLoading(true);
     try {
-      const response = await fetch("http://192.168.1.7:8000/reset-password", {
+      getCsrfToken();
+      const response = await fetch(`http://${domain}:8000/reset-password`, {
         method: "POST",
         credentials: "include",
         headers: {
@@ -212,7 +242,11 @@ function AuthApi({ children }) {
       if (response.status == 422) {
         const answer = await response.json();
         if (answer.errors.email) {
-          toast.warning(answer.message);
+          showToast(
+            "warning",
+            t("password.notifications.title"),
+            t("password.notifications.email_error", { message: answer.message })
+          );
           setTimeout(() => {
             navigate("/email");
           }, 2000);
@@ -225,7 +259,11 @@ function AuthApi({ children }) {
       }
       if (response.status == 200) {
         const answer = await response.json();
-        toast.success(answer.status);
+        showToast(
+          "success",
+          t("password.notifications.title"),
+          t("password.notifications.success", { message: answer.message })
+        );
         setTimeout(() => {
           navigate("/login");
         }, 2000);
@@ -268,9 +306,26 @@ function AuthApi({ children }) {
         resetErrors,
         setResetErrors,
         resetLoading,
+        getCsrfToken,
+        loading,
       }}
     >
-      {children}
+      {loading ? (
+        <div className="min-h-screen flex items-center justify-center bg-[#e9e9e7] dark:bg-gradient-to-br dark:from-slate-900 dark:to-slate-950">
+          <div className="flex flex-col items-center space-y-4">
+            <p className="text-gray-700 dark:text-gray-300 text-sm font-medium animate-pulse">
+              <l-cardio
+                size="55"
+                stroke="4"
+                speed="1.5"
+                color={themeToggle ? "white" : "black"}
+              />
+            </p>
+          </div>
+        </div>
+      ) : (
+        children
+      )}
     </AuthContext.Provider>
   );
 }

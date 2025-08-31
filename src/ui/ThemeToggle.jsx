@@ -6,95 +6,102 @@ const Theme = () => {
   const { themeToggle, setThemeToggle } = useAppContext();
   return (
     <StyledWrapper>
-      <label className="switch">
-        <input
-          type="checkbox"
-          checked={themeToggle}
-          onChange={() => setThemeToggle(!themeToggle)}
-        />
-        <span className="slider" />
-      </label>
+      <div className="container">
+        <label htmlFor="switch" className="toggle">
+          <input
+            type="checkbox"
+            checked={themeToggle}
+            onChange={() => setThemeToggle(!themeToggle)}
+            className="input"
+            id="switch"
+          />
+          <div className="icon icon--moon">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              width={32}
+              height={32}
+            >
+              <path
+                fillRule="evenodd"
+                d="M9.528 1.718a.75.75 0 01.162.819A8.97 8.97 0 009 6a9 9 0 009 9 8.97 8.97 0 003.463-.69.75.75 0 01.981.98 10.503 10.503 0 01-9.694 6.46c-5.799 0-10.5-4.701-10.5-10.5 0-4.368 2.667-8.112 6.46-9.694a.75.75 0 01.818.162z"
+                clipRule="evenodd"
+              />
+            </svg>
+          </div>
+          <div className="icon icon--sun">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              width={32}
+              height={32}
+            >
+              <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z" />
+            </svg>
+          </div>
+        </label>
+      </div>
     </StyledWrapper>
   );
 };
 
 const StyledWrapper = styled.div`
-  /* The switch - the box around the slider */
-  .switch {
-    font-size: 14px;
-    position: relative;
-    display: inline-block;
-    width: 3.5em;
-    height: 2em;
-  }
-
-  /* Hide default HTML checkbox */
-  .switch input {
-    opacity: 0;
-    width: 0;
-    height: 0;
-  }
-
-  /* The slider */
-  .slider {
-    position: absolute;
+  .toggle {
+    background-color: #4b4b4b; /* Neutral gray background for light mode */
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
     cursor: pointer;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background-color: #223243;
-    transition: 0.4s;
-    border-radius: 30px;
+    box-shadow: 0 0 50px 20px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.7s ease-in-out; /* Smooth color transition */
+    line-height: 1;
   }
 
-  .slider:before {
-    position: absolute;
-    content: "";
-    height: 1.4em;
-    width: 1.4em;
-    border-radius: 20px;
-    left: 0.3em;
-    bottom: 0.3em;
-    background-color: #223243;
-    box-shadow: inset 2px -2px 0 1.8px #fff;
-    transition: 0.4s;
-    animation: anima1 0.3s linear;
+  .input {
+    display: none;
   }
 
-  @keyframes anima1 {
-    0% {
-      transform: translateX(1.5em);
-    }
-
-    80% {
-      transform: translateX(-0.3em);
-    }
-
-    100% {
-      transform: translateX(0em);
-    }
+  .icon {
+    grid-column: 1 / 1;
+    grid-row: 1 / 1;
+    transition: transform 500ms ease-in-out;
   }
 
-  .switch input:checked + .slider:before {
-    background-color: yellow;
-    box-shadow: none;
-    transform: translateX(1.5em);
-    animation: anima 0.3s linear;
+  .icon--moon {
+    transition-delay: 200ms;
+    color: #d1d1d1; /* Light color for moon icon in light mode */
   }
 
-  @keyframes anima {
-    0% {
-      transform: translateX(0px);
-    }
+  .icon--sun {
+    transform: scale(0);
+    color: #ffb900; /* Gold color for sun icon */
+  }
 
-    80% {
-      transform: translateX(1.6em);
-    }
+  #switch:checked + .icon--moon {
+    transform: rotate(360deg) scale(0);
+  }
 
-    100% {
-      transform: translateX(1.4em);
-    }
+  #switch:checked ~ .icon--sun {
+    transition-delay: 200ms;
+    transform: scale(1) rotate(360deg);
+  }
+
+  /* Dark Mode Toggle */
+  #switch:checked + .icon--sun {
+    color: #f9f9f9; /* Light color for sun icon in dark mode */
+  }
+
+  /* Background transition for dark mode toggle */
+  #switch:checked + .icon--moon {
+    color: #333333; /* Dark mode moon icon */
+  }
+
+  .toggle {
+    background-color: #2f2f2f; /* Dark background for the toggle in dark mode */
   }
 `;
 
