@@ -3,7 +3,6 @@ import { useAdminContext } from "../../contexts/AdminContext";
 import PhoneInput, { isValidPhoneNumber } from "react-phone-number-input";
 import "react-phone-number-input/style.css";
 import Cookies from "js-cookie";
-import "./phone.css";
 import domain from "../../backend/domain";
 import { useNavigate } from "react-router-dom";
 
@@ -545,8 +544,8 @@ function AddDoctor() {
                           {addingErrors.licenseNumber}
                         </p>
                       )}
-                    </div> 
-                    
+                    </div>
+
                     <div>
                       <label
                         htmlFor="yearsExperience"
