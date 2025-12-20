@@ -1,2 +1,2 @@
-const domain = "192.168.0.135";
+const domain = "localhost";
 export default domain;

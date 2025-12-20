@@ -42,7 +42,7 @@ import IsPatient from "./Routes/IsLogged";
 import Guest from "./Routes/Guest";
 import NotFound from "./NotFound";
 
-function App() {
+function  App() {
   useEffect(() => {
     AOS.init({
       duration: 1200, // Animation duration (optional)
