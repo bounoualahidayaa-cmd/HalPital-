@@ -42,7 +42,7 @@ import IsPatient from "./Routes/IsLogged";
 import Guest from "./Routes/Guest";
 import NotFound from "./NotFound";
 
-function  App() {
+function App() {
   useEffect(() => {
     AOS.init({
       duration: 1200, // Animation duration (optional)
@@ -70,41 +70,41 @@ function  App() {
                       <Route
                         path="/login"
                         element={
-                          <Guest>
-                            <Login />
-                          </Guest>
+                          //<Guest>
+                          <Login />
+                          //</Guest>
                         }
                       />
                       <Route
                         path="/signup"
                         element={
-                          <Guest>
-                            <Signup />
-                          </Guest>
+                          //<Guest>
+                          <Signup />
+                          //</Guest>
                         }
                       />
                       <Route
                         path="/email"
                         element={
-                          <Guest>
-                            <Email />
-                          </Guest>
+                          //<Guest>
+                          <Email />
+                          //</Guest>
                         }
                       />
                       <Route
                         path="/password-reset/:token"
                         element={
-                          <Guest>
-                            <Password />
-                          </Guest>
+                          // <Guest>
+                          <Password />
+                          //</Guest>
                         }
                       />
                       <Route
                         path="/appointments"
                         element={
-                          <IsPatient>
-                            <Booking />
-                          </IsPatient>
+                          // <IsPatient>
+                          <Booking />
+                          // {/* </IsPatient> */}
                         }
                       />
                       <Route path="/profile/:id" element={<Profile />} />
@@ -120,9 +120,9 @@ function  App() {
                     <Route
                       path="/doctor"
                       element={
-                        <IsDoctor>
-                          <DoctorLayout />
-                        </IsDoctor>
+                        // <IsDoctor>
+                        <DoctorLayout />
+                        // </IsDoctor>
                       }
                     >
                       <Route index element={<DoctorHome />} />
@@ -144,9 +144,9 @@ function  App() {
                     <Route
                       path="/admin"
                       element={
-                        <IsAdmin>
-                          <Admin />
-                        </IsAdmin>
+                        // <IsAdmin>
+                        <Admin />
+                        // </IsAdmin>
                       }
                     >
                       <Route index element={<AdminHome />} />

@@ -58,7 +58,7 @@ const DoctorLayout = ({ children }) => {
               <div className="flex flex-col">
                 <h1 className="font-bold text-xl md:text-2xl text-slate-800 dark:text-white tracking-tight">
                   <span className="fontClicker text-4xl sm:text-5xl text-[#00b7a7]">
-                    W
+                    H
                   </span>
                   <span className="font-medium">alPital</span>
                   <span className="ml-2 text-sm font-semibold bg-teal-100 dark:bg-teal-900 text-teal-700 dark:text-teal-300 px-2 py-0.5 rounded">
@@ -291,7 +291,7 @@ const DoctorLayout = ({ children }) => {
             <div data-aos="fade-right">
               <div className="flex items-center space-x-3 mb-4">
                 <span className="font-bold text-xl text-slate-800 dark:text-white">
-                  <span className="fontClicker text-3xl text-[#00b9a5]">W</span>
+                  <span className="fontClicker text-3xl text-[#00b9a5]">H</span>
                   alPital
                   <span className="ml-1 text-xs font-semibold bg-teal-100 dark:bg-teal-900 text-teal-700 dark:text-teal-300 px-1.5 py-0.5 rounded">
                     {t("doctor_layout.logo_role")}

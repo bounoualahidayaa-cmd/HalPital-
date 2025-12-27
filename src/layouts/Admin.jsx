@@ -236,7 +236,7 @@ const AdminLayout = ({ children }) => {
               <div className="flex flex-col">
                 <h1 className="font-bold text-2xl text-white tracking-tight truncate">
                   <span className="fontClicker text-4xl text-teal-200 drop-shadow-lg">
-                    W
+                    H
                   </span>
                   <span className="font-medium text-white">alPital</span>
                 </h1>
@@ -247,7 +247,7 @@ const AdminLayout = ({ children }) => {
             ) : (
               <div className="flex justify-center w-full">
                 <span className="fontClicker text-4xl text-teal-200 drop-shadow-lg">
-                  W
+                  H
                 </span>
               </div>
             )}

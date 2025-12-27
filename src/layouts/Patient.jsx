@@ -91,7 +91,7 @@ function Patient({ children }) {
               <div className="flex flex-col">
                 <h1 className="font-bold text-xl md:text-2xl text-slate-800 dark:text-white tracking-tight">
                   <span className="fontClicker text-4xl sm:text-5xl text-[#00b7a7]">
-                    W
+                    H
                   </span>
                   <span className="font-medium">alPital</span>
                 </h1>
@@ -391,7 +391,7 @@ function Patient({ children }) {
             <div data-aos="fade-right">
               <div className="flex items-center space-x-3 mb-4">
                 <span className="font-bold text-xl text-slate-800 dark:text-white">
-                  <span className="fontClicker text-3xl text-[#00b9a5]">W</span>
+                  <span className="fontClicker text-3xl text-[#00b9a5]">H</span>
                   alPital
                 </span>
               </div>
